@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LA'MITA – Natural Hair Oil</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">LA'MITA</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartToggle">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="hero-badge"><i class="fas fa-leaf"></i> 100% Natural</span>
+      <h1 class="hero-title">
+        Healthy Hair<br />
+        <span class="highlight">Starts Here</span>
+      </h1>
+      <p class="hero-sub">Nourish, moisturize, and transform your hair with LA'MITA's premium natural hair oil.</p>
+      <div class="hero-buttons">
+        <a href="#product" class="btn btn-primary"><i class="fas fa-shopping-bag"></i> Shop Now</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+      <div class="hero-stats">
+        <div><span>100%</span> Natural</div>
+        <div><span>🇰🇪</span> Made in Kenya</div>
+        <div><span>✨</span> Premium Quality</div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="bottle-display">
+        <div class="bottle-glow"></div>
+        <div class="bottle">
+          <div class="bottle-cap"></div>
+          <div class="bottle-body">
+            <div class="bottle-label">
+              <span>LA'MITA</span>
+              <span>HAIR OIL</span>
+            </div>
+            <div class="bottle-oil"></div>
+          </div>
+        </div>
+        <div class="floating-leaf leaf1">🌿</div>
+        <div class="floating-leaf leaf2">✨</div>
+        <div class="floating-leaf leaf3">🌸</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Our Story</span>
+        <h2>About LA'MITA</h2>
+        <p>Pure, natural care for your beautiful hair</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card"><i class="fas fa-seedling"></i><h3>Natural Ingredients</h3><p>Finest natural oils and botanical extracts.</p></div>
+        <div class="about-card"><i class="fas fa-heart"></i><h3>Made with Love</h3><p>Every bottle crafted with dedication.</p></div>
+        <div class="about-card"><i class="fas fa-truck"></i><h3>Delivery Across Kenya</h3><p>We deliver to every corner of Kenya.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT ===== -->
+  <section id="product" class="product">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Our Product</span>
+        <h2>LA'MITA Hair Oil</h2>
+        <p>Your daily dose of hair nourishment</p>
+      </div>
+      <div class="product-card">
+        <div class="product-image">
+          <div class="mini-bottle">
+            <div class="mb-cap"></div>
+            <div class="mb-body">
+              <div class="mb-label"><span>LA'MITA</span><span>OIL</span></div>
+              <div class="mb-oil"></div>
+            </div>
+          </div>
+          <span class="badge">Best Seller</span>
+        </div>
+        <div class="product-details">
+          <h3>LA'MITA Natural Hair Oil</h3>
+          <p class="desc">Premium blend of natural oils to nourish, strengthen, and add shine.</p>
+          <ul class="features">
+            <li><i class="fas fa-check-circle"></i> 100% Natural</li>
+            <li><i class="fas fa-check-circle"></i> No Chemicals</li>
+            <li><i class="fas fa-check-circle"></i> All Hair Types</li>
+          </ul>
+          <div class="price-row">
+            <span class="price">KSh 500</span>
+            <span class="unit">per bottle</span>
+          </div>
+          <div class="product-actions">
+            <div class="qty-selector">
+              <button class="qty-btn" id="qtyDec">−</button>
+              <span id="qtyValue">1</span>
+              <button class="qty-btn" id="qtyInc">+</button>
+            </div>
+            <button class="btn btn-primary add-to-cart" id="addToCart">
+              <i class="fas fa-cart-plus"></i> Add to Cart
+            </button>
+          </div>
+          <button class="btn btn-inquiry" id="inquiryBtn">
+            <i class="fas fa-phone"></i> Inquiry / Order
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BENEFITS ===== -->
+  <section id="benefits" class="benefits">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Why Choose Us</span>
+        <h2>Benefits of LA'MITA</h2>
+        <p>Transform your hair with every application</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card"><div class="icon">🌿</div><h3>Deep Nourishment</h3><p>Penetrates deep for stronger hair.</p></div>
+        <div class="benefit-card"><div class="icon">✨</div><h3>Soft & Shiny</h3><p>Restores natural luster and softness.</p></div>
+        <div class="benefit-card"><div class="icon">💚</div><h3>Reduces Breakage</h3><p>Strengthens strands, reduces split ends.</p></div>
+        <div class="benefit-card"><div class="icon">🌸</div><h3>Everyday Use</h3><p>Lightweight formula for daily use.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <span class="tag">Get in Touch</span>
+          <h2>Order Your LA'MITA Oil</h2>
+          <p>Because confidence begins with healthy hair 💚</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <div><span>Call / WhatsApp</span><a href="tel:0728822221">0728 822 221</a></div>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-instagram"></i>
+              <div><span>Instagram</span><a href="#">@lamita4717</a></div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-truck"></i>
+              <div><span>Delivery</span><span>Available across Kenya 🇰🇪</span></div>
+            </div>
+          </div>
+          <a href="tel:0728822221" class="btn btn-primary btn-large">
+            <i class="fas fa-phone"></i> Inquiry Now
+          </a>
+        </div>
+        <div class="contact-visual">
+          <div class="contact-bottle">
+            <div class="cb-cap"></div>
+            <div class="cb-body">
+              <div class="cb-label"><span>LA'MITA</span><span>OIL</span></div>
+              <div class="cb-oil"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">🌿 LA'MITA</div>
+          <p>Healthy Hair Starts Here. Natural hair oil crafted with love in Kenya.</p>
+          <div class="socials">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#product">Product</a></li><li><a href="#benefits">Benefits</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div class="footer-links"><h4>Contact</h4><ul><li><i class="fas fa-phone"></i> 0728 822 221</li><li><i class="fab fa-instagram"></i> @lamita4717</li><li><i class="fas fa-truck"></i> Kenya-wide delivery</li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 LA'MITA Hair Care. Made with 💚 in Kenya.</p></div>
+    </div>
+  </footer>
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+      <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><span id="cartTotal">KSh 0</span></div>
+      <button class="btn btn-primary btn-full checkout-btn" id="checkoutBtn">
+        <i class="fab fa-whatsapp"></i> Checkout via WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
